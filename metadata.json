@@ -1,0 +1,6 @@
+{
+  "name": "Kamakshi's Universe",
+  "description": "A personalized, cinematic birthday web application celebrating Kamakshi with interactive memories, love notes, quiz, starring reveal, and interactive party features.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
